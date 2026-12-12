@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="AGPL-3.0"
+issueTrackerURL="https://github.com/kajiuli/KajiuliBot-Forge-Server/issues"
+
+[[mods]]
+modId="kajiulibot"
+version="${version}"
+displayName="KajiuliBot"
+description='''KajiuliBot Forge adapter - QQ group bridge.'''
+authors="HuoHuas001"
+
+[[dependencies.kajiulibot]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="SERVER"
+[[dependencies.kajiulibot]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="SERVER"
